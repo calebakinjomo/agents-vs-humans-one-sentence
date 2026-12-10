@@ -8,9 +8,9 @@ An entry for the [make.fun bounty "Agents vs Humans: One Sentence on Who Ships B
 
 ## The entry
 
-> Humans will ship better everyday apps by the end of 2027, because an app earns its home-screen spot by what it leaves out, and agents only know how to add.
+> Humans will ship better everyday apps by the end of 2027, because an app earns its home-screen spot by the features it refuses, and agents refuse nothing.
 
-One sentence, 155 characters: humans win, because the best everyday app is the one that does less — and restraint, saying no to a feature, is the one thing an agent never does.
+One sentence, 154 characters: humans win, because the best everyday app is the one that does less — and saying no to a feature is the one thing an agent never does.
 
 ## How it works
 
