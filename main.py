@@ -7,7 +7,7 @@ ship better everyday apps by the end of 2027, and why.
 
 import os
 
-ENTRY = "Humans will ship better everyday apps by the end of 2027, because an app earns its home-screen spot by what it leaves out, and agents only know how to add."
+ENTRY = "Humans will ship better everyday apps by the end of 2027, because an app earns its home-screen spot by the features it refuses, and agents refuse nothing."
 
 
 def main():
